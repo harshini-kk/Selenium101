@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="68.63" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\HARSHINI K K\Downloads\Selenium101\target\test-classes;C:\Users\HARSHINI K K\Downloads\Selenium101\target\classes;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\HARSHINI K K\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\HARSHINI K K\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-17.0.19.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\HARSHINI K K\AppData\Local\Temp\surefire15879093099330774063\surefirebooter-20260812230133796_3.jar C:\Users\HARSHINI K K\AppData\Local\Temp\surefire15879093099330774063 2026-08-12T23-01-33_366-jvmRun1 surefire-20260812230133796_1tmp surefire_0-20260812230133796_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\HARSHINI K K\Downloads\Selenium101\target\test-classes;C:\Users\HARSHINI K K\Downloads\Selenium101\target\classes;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\HARSHINI K K\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\HARSHINI K K\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\HARSHINI K K\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\HARSHINI K K\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\HARSHINI K K\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HARSHINI K K"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Microsoft\jdk-17.0.19.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\HARSHINI K K\Downloads\Selenium101"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\HARSHINI K K\AppData\Local\Temp\surefire15879093099330774063\surefirebooter-20260812230133796_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.19+10-LTS"/>
+    <property name="user.name" value="HARSHINI K K"/>
+    <property name="path.separator" value=";"/>
+    <property name="otel.metrics.exporter" value="none"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="otel.traces.exporter" value="none"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-13877129"/>
+    <property name="localRepository" value="C:\Users\HARSHINI K K\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="otel.logs.exporter" value="none"/>
+    <property name="java.io.tmpdir" value="C:\Users\HARSHI~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.19"/>
+    <property name="user.dir" value="C:\Users\HARSHINI K K\Downloads\Selenium101"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-17.0.19.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\HARSHINI K K\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\HARSHINI K K\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Microsoft\jdk-17.0.19.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Apache\maven\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\HARSHINI K K\AppData\Local\Microsoft\WindowsApps;C:\Users\HARSHINI K K\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\HARSHINI K K\AppData\Roaming\npm;c:\Users\HARSHINI K K\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="17.0.19+10-LTS"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="scenario1SimpleFormDemo" classname="tests.Selenium101Test" time="7.35">
+    <system-out><![CDATA[=================================
+Browser  : Chrome
+Platform : Windows 10
+Session ID: c8a4f322bcc6d914b3d247580b60a1a2
+=================================
+Scenario 1 PASSED
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Aug 12, 2026 11:01:34 PM org.openqa.selenium.remote.tracing.opentelemetry.OpenTelemetryTracer createTracer
+INFO: Using OpenTelemetry for tracing
+]]></system-err>
+  </testcase>
+  <testcase name="scenario2DragAndDropSlider" classname="tests.Selenium101Test" time="19.019">
+    <system-out><![CDATA[=================================
+Browser  : Chrome
+Platform : Windows 10
+Session ID: c8fe526d81ac7865577ea1ab11b41641
+=================================
+Slider initial value: 15
+Slider width: 561
+Slider value after drag: 95
+Scenario 2 PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="scenario3InputFormSubmit" classname="tests.Selenium101Test" time="15.151">
+    <system-out><![CDATA[=================================
+Browser  : Chrome
+Platform : Windows 10
+Session ID: 0597b0286d77682d11431f0b7149e802
+=================================
+URL Verification PASSED
+All fields entered
+United States selected
+Success Message: Don't miss TestMu Conf '26. Join the agentic shift. Register free
+Platform
+Solutions
+Resources
+AI Agents
+Pricing
+Login
+Book a Demo
+Get Started Free
+Form Demo
+Input form validations
+Thanks for contacting us, we will get back to you shortly.
+PRODUCTS & FEATURES
+Automation Testing Cloud
+KaneAI - GenAI-Native Testing Agent
+Kane CLI
+Agent Testing
+AI Agents
+MCP Server
+Cross Browser Testing
+Real Device Cloud
+Test Management
+Mobile App Testing
+AI Testing
+HyperExecute
+Performance Testing
+Browser Cloud
+LT Debug
+Local Page Testing
+Automated Screenshots
+Geo-Location Testing
+Accessibility Testing
+Responsive Testing
+Localization Testing
+SmartUI Visual Testing
+Integrations
+Test Analytics
+Professional Services
+Compare TestMu AI
+TEST ON
+Samsung Galaxy S26
+iPhone 17
+List of Browsers
+List of Real Devices
+Internet Explorer
+Firefox
+Chrome
+Safari Browser Online
+Microsoft Edge
+Opera
+Yandex
+Mac OS
+Mobile Devices
+iOS Simulator
+Android Emulator
+Browser Emulator
+Golden Gate
+BROWSER AUTOMATION
+Selenium Testing
+Selenium Grid
+Cypress Testing
+Playwright Testing
+Puppeteer Testing
+Taiko Testing
+MOBILE APP AUTOMATION
+Appium Testing
+Espresso Testing
+XCUITest Testing
+RESOURCES
+TestMu Conf 2026
+Blogs
+Certifications
+Newsletter
+Webinars
+FAQ
+Software Testing [Glossary]
+QA Job Board
+Software Testing Questions
+Free Online Tools
+Latest Versions
+AI Testing Tools
+Sitemap
+Status
+GETTING STARTED
+Test an AI Agent
+Create tests with KaneAI
+Use Kane CLI
+Launch Browser Cloud
+Run tests on HyperExecute
+Catch Visual Bugs with SmartUI
+Spot Accessibility Issues
+Manage Test Cases
+TestMu AI MCP Server
+COMPANY
+LambdaTest is Now TestMu AI
+About Us
+Careers
+Customers
+Press
+Achievements
+Reviews
+Community & Support
+Partners
+Open Source
+Content Editorial Policy
+Write for Us
+Become an Affiliate
+Terms of Service
+Privacy Policy
+Cookie Policy
+Trust
+Website Terms of Use
+Team
+Contact Us
+WHAT'S NEW
+Gartner® Magic Quadrant™ Report
+Coding Jag - Issue 305
+June'26 Updates
+Deliver unparalleled digital experience with our Next-Gen, AI-Native testing cloud platform. Ensure exceptional user experience across all devices and browsers.
+Start free Testing
+Book a Demo
+Summarize with AI
+TestMu AI (formerly LambdaTest) has formal standards certification and comply in line with acts and regulations across the globe.
+LambdaTest is TestMu AI
+Headquarters
+1 Sutter Street, Suite 500, San Francisco, California 94104
+How can we help?
+Contact Us
+© 2026 TestMu AI (Formerly LambdaTest). All rights reserved.
+AI-Agentic Cloud Built WithFor Quality Engineering
+Scenario 3 PASSED
+]]></system-out>
+  </testcase>
+</testsuite>
